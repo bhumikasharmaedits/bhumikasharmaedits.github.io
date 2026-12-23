@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bhumika Sharma — Video Editor Portfolio</title>
+  <meta name="description" content="Bhumika Sharma is a video editor crafting high-retention talking heads, scroll-stopping short-form stories and polished long-form content.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700,900&display=swap">
+  <link rel="stylesheet" href="styles.css?v=13">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#home" class="logo">Bhumika Sharma<span class="dot">.</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#process">Process</a>
+    </nav>
+    <a href="#contact" class="btn btn-outline">Let's talk
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+    </a>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO / SHOWREEL -->
+  <section id="home" class="hero">
+    <div class="container hero-copy">
+      <span class="status reveal" style="--d:0"><span class="status-dot"></span>Available for freelance &amp; full-time</span>
+      <h1 class="h-hero">
+        <span class="line reveal" style="--d:1">I edit videos</span>
+        <span class="line reveal" style="--d:2">that <span class="word-swap" id="wordSwap" aria-live="off">
+          <span class="ws is-in">hook.</span>
+          <span class="ws">hold.</span>
+          <span class="ws">feel.</span>
+          <span class="ws">convert.</span>
+        </span></span>
+      </h1>
+      <p class="hero-sub reveal" style="--d:3">High-retention talking heads, scroll-stopping short-form stories and polished long-form content.</p>
+    </div>
+
+    <!-- Showreel: motion-graphics reel built from your own clips -->
+    <div class="container">
+      <div class="reel-card reveal-reel" id="reelCard">
+        <div class="reel" id="reel" role="group" aria-label="Showreel: animated intro, then short-form and long-form edits by Bhumika Sharma">
+
+          <div class="scene s-intro" data-dur="3000">
+            <span class="s-tag">Showreel · 2026</span>
+            <h2 class="kin"><span style="--i:0">Hi,</span> <span style="--i:1">I'm</span> <span style="--i:2">Bhumika</span><span class="kin-dot" style="--i:3">.</span></h2>
+          </div>
+
+          <div class="scene s-role grid-bg" data-dur="2800">
+            <h2 class="kin dark"><span style="--i:0">Video</span> <span style="--i:1">editor</span></h2>
+            <p class="s-pill">&amp; storyteller</p>
+          </div>
+
+          <div class="scene s-shorts" data-dur="4200">
+            <div class="row3">
+              <video data-src="videos/short-form-03.mp4" data-start="3" muted playsinline preload="auto" style="--i:0"></video>
+              <video data-src="videos/reel-podcast.mp4" muted loop playsinline preload="auto" style="--i:1"></video>
+            </div>
+            <span class="s-label">Short-form</span>
+          </div>
+
+          <div class="scene s-long" data-dur="4200">
+            <video class="full" data-src="videos/long-form-01.mp4" data-start="4" muted playsinline preload="auto"></video>
+            <span class="s-label">Long-form &amp; podcasts</span>
+          </div>
+
+          <div class="scene s-craft" data-dur="3800">
+            <div class="row4">
+              <video data-src="videos/reel-podcast.mp4" muted loop playsinline preload="auto"></video>
+              <video data-src="videos/reel-tesla.mp4" muted loop playsinline preload="auto"></video>
+              <video data-src="videos/reel-manoj.mp4" muted loop playsinline preload="auto"></video>
+            </div>
+            <div class="flash"><span style="--i:0">Captions</span><span style="--i:1">Motion</span><span style="--i:2">Color</span><span style="--i:3">Sound</span></div>
+          </div>
+
+          <div class="scene s-outro" data-dur="3400">
+            <h2 class="kin"><span style="--i:0">Let's</span> <span style="--i:1">make</span> <span style="--i:2">the</span><br><span style="--i:3">next</span> <span style="--i:4">cut</span> <span class="accent-w" style="--i:5">count.</span></h2>
+            <a class="s-tag s-link" href="https://bhumikasharmaux.github.io/" target="_blank" rel="noopener">bhumikasharmaux.github.io</a>
+          </div>
+        </div>
+
+        <div class="reel-ui">
+          <button class="ctrl" id="playBtn" type="button" aria-label="Pause showreel">
+            <svg class="ic-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>
+            <svg class="ic-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+          </button>
+        </div>
+        <div class="reel-progress" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+  </section>
+  <!-- WORK -->
+  <section id="work" class="container section">
+    <div class="section-head">
+      <h2 class="h-xl">Selected work<span class="dot">.</span></h2>
+      <div class="toggle" role="tablist" aria-label="Video format">
+        <button class="toggle-btn is-active" role="tab" aria-selected="true" aria-controls="panel-short" id="tab-short" data-panel="panel-short">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          Short-form
+        </button>
+        <button class="toggle-btn" role="tab" aria-selected="false" aria-controls="panel-long" id="tab-long" data-panel="panel-long">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          Long-form
+        </button>
+      </div>
+    </div>
+
+    <!-- Short-form -->
+    <div class="panel" id="panel-short" role="tabpanel" aria-labelledby="tab-short">
+      <div class="work-intro">
+        <p class="eyebrow-muted">Reels · Shorts · Social edits</p>
+        <h3 class="h-lg">Scroll-stopping stories</h3>
+        <p class="muted">Short-form edits shaped for attention, rhythm and clear visual storytelling.</p>
+      </div>
+      <div class="shorts-grid">
+        <figure class="clip"><div class="clip-frame grid-bg v"><video data-src="videos/short-form-03.mp4" muted playsinline loop preload="metadata"></video><button class="play" type="button" aria-label="Play short-form edit 01"></button><span class="dur">00:38</span></div></figure>
+        <figure class="clip"><div class="clip-frame grid-bg v"><video data-src="videos/short-podcast.mp4" data-local muted playsinline loop preload="metadata"></video><button class="play" type="button" aria-label="Play short-form edit 02"></button><span class="dur">00:27</span></div></figure>
+        <figure class="clip"><div class="clip-frame grid-bg v"><video data-src="videos/short-tesla.mp4" data-local muted playsinline loop preload="metadata"></video><button class="play" type="button" aria-label="Play short-form edit 03"></button><span class="dur">00:15</span></div></figure>
+        <figure class="clip"><div class="clip-frame grid-bg v"><video data-src="videos/short-manoj.mp4" data-local muted playsinline loop preload="metadata"></video><button class="play" type="button" aria-label="Play short-form edit 04"></button><span class="dur">00:17</span></div></figure>
+      </div>
+    </div>
+
+    <!-- Long-form -->
+    <div class="panel" id="panel-long" role="tabpanel" aria-labelledby="tab-long" hidden>
+      <div class="work-intro">
+        <p class="eyebrow-muted">YouTube · Podcasts · Interviews</p>
+        <h3 class="h-lg">Stories with room to breathe</h3>
+        <p class="muted">Long-form edits built around pacing, narrative clarity and moments that keep viewers watching.</p>
+      </div>
+      <div class="long-list">
+        <article class="long-row">
+          <div class="clip-frame grid-bg h"><video data-src="videos/long-form-01.mp4" muted playsinline preload="metadata"></video><button class="play" type="button" aria-label="Play long-form edit 01"></button><span class="dur">00:35</span></div>
+        </article>
+        <article class="long-row">
+          <div class="clip-frame grid-bg h"><video data-src="videos/long-toxic.mp4" data-local muted playsinline preload="metadata"></video><button class="play" type="button" aria-label="Play long-form edit 02"></button><span class="dur">00:55</span></div>
+        </article>
+        <article class="long-row">
+          <div class="clip-frame grid-bg h"><video data-src="videos/long-intro.mp4" data-local muted playsinline preload="metadata"></video><button class="play" type="button" aria-label="Play long-form edit 03"></button><span class="dur">00:48</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="container section about">
+    <div class="about-photo"><img src="assets/profile.png" alt="Portrait of Bhumika Sharma" loading="lazy"></div>
+    <div class="about-text">
+      <p class="eyebrow">About</p>
+      <h2 class="h-xl">Every frame<br>has a job<span class="dot">.</span></h2>
+      <p>I'm Bhumika, a video editor who turns raw footage into stories people actually finish watching — from educational and business content to fitness edits and podcasts.</p>
+      <p>My background in UI/UX design shapes how I edit: I think about the viewer first, build clear structure, and use captions, motion and pacing to guide attention without losing the story.</p>
+      <ul class="chips" aria-label="Tools">
+        <li>Premiere Pro</li>
+        <li>After Effects</li>
+        <li>AI tools</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="process">
+    <div class="container">
+      <div class="process-head">
+        <div>
+          <p class="eyebrow band-eyebrow">Editing specialties</p>
+          <h2 class="h-xl">From raw footage<br>to final feeling.</h2>
+        </div>
+        <p class="process-sub">A focused workflow built to hold attention — from the first hook to the final export.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>
+          <h3>Story &amp; pacing</h3>
+          <p>Hooks, structure, selects, rhythm and retention-focused cuts.</p>
+        </div>
+        <div class="step">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h10"/></svg>
+          <h3>Visual polish</h3>
+          <p>Captions, motion graphics, B-roll, reframing and color correction.</p>
+        </div>
+        <div class="step">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4M7 6v12M11 3v18M15 7v10M19 10v4"/></svg>
+          <h3>Sound &amp; delivery</h3>
+          <p>Audio cleanup, music, sound effects, quality checks and export.</p>
+        </div>
+        <div class="step">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
+          <h3>AI-assisted workflow</h3>
+          <p>AI B-roll, research, transcription and faster creative iteration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="container contact-grid">
+      <div class="contact-left">
+        <p class="eyebrow">Have a project in mind?</p>
+        <h2 class="h-xxl">Let's make<br><span class="accent-text">the next <span class="nowrap">cut count.</span></span></h2>
+        <p class="muted lead">Tell me about your footage, timeline and goals — I'll get back to you with the right editing approach.</p>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:bhumika10699@gmail.com" class="contact-link"><span class="label">Drop me a line</span><span class="value">bhumika10699@gmail.com</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a href="https://www.linkedin.com/in/bhumikasharmaedits/" target="_blank" rel="noopener" class="contact-link"><span class="label">Connect</span><span class="value">LinkedIn</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-row">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+      </nav>
+      <p class="footer-copy">© 2026. All rights reserved.</p>
+      <a href="#contact" class="btn btn-outline">Let's talk
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<a href="#home" class="to-top" id="toTop" aria-label="Back to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</a>
+
+<script src="script.js?v=11"></script>
+</body>
+</html>
