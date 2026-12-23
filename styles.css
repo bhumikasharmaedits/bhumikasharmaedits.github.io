@@ -161,7 +161,7 @@ p { margin: 0; }
 @keyframes popin { from { transform: rotate(-3deg) scale(0); } to { transform: rotate(-3deg) scale(1); } }
 
 /* Clip layouts */
-.row3, .row4 { display: flex; gap: 1.6cqw; height: 82%; }
+.row3, .row4 { display: flex; gap: 2.4cqw; height: 80%; }
 .row3 video, .row4 video { height: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 1.4cqw; background: #222; box-shadow: 0 2cqw 4cqw rgba(0,0,0,0.3); }
 .is-active .row3 video { animation: slideup .8s var(--ease) both; animation-delay: calc(var(--i) * 140ms + 150ms); }
 @keyframes slideup { from { transform: translateY(70%) rotate(3deg); opacity: 0; } to { transform: none; opacity: 1; } }
